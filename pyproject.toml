@@ -3,8 +3,8 @@ requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [project]
-name = "critique-api"
-version = "0.1.0"
+name = "critique-api-cli"
+version = "0.1.1"
 description = "Official CLI for creating and running Critique API endpoints"
 readme = "README.md"
 requires-python = ">=3.10"

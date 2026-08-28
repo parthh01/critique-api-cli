@@ -14,13 +14,13 @@ dependencies unless that application directly needs it.
 With `pipx`:
 
 ```bash
-pipx install critique-api
+pipx install critique-api-cli
 ```
 
 With `uv`:
 
 ```bash
-uv tool install critique-api
+uv tool install critique-api-cli
 ```
 
 Set the API key in the environment:
@@ -79,7 +79,7 @@ Releases use PyPI Trusted Publishing and do not require a stored API token.
 1. Update the version in `pyproject.toml` and
    `src/critique_api_cli/__init__.py`.
 2. Merge the release commit to `main`.
-3. Create and push the matching tag, such as `v0.1.0`.
+3. Create and push the matching tag, such as `v0.1.1`.
 4. The publish workflow builds, verifies, and uploads the distribution.
 
 Before the first release, configure a pending GitHub Actions publisher on PyPI
@@ -87,7 +87,7 @@ with these exact values:
 
 | Field | Value |
 |---|---|
-| PyPI project name | `critique-api` |
+| PyPI project name | `critique-api-cli` |
 | GitHub owner | `parthh01` |
 | GitHub repository | `critique-api-cli` |
 | Workflow filename | `publish.yml` |

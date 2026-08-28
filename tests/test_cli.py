@@ -8,7 +8,7 @@ from critique_api_cli import __version__
 
 
 def test_runtime_version_matches_package_metadata():
-    assert __version__ == version("critique-api")
+    assert __version__ == version("critique-api-cli")
 
 
 def test_cli_requires_api_key(monkeypatch):
@@ -42,7 +42,7 @@ def test_cli_builds_authenticated_json_request(monkeypatch):
     assert outgoing.full_url == "https://api.example.test/v1/design-api"
     assert outgoing.method == "POST"
     assert outgoing.get_header("X-api-key") == "secret-test-key"
-    assert outgoing.get_header("User-agent") == "critique-api-cli/0.1.0"
+    assert outgoing.get_header("User-agent") == "critique-api-cli/0.1.1"
     assert outgoing.data == b'{"original_prompt": "Create an endpoint"}'
     assert result == {"response": {"id": 42}}
 

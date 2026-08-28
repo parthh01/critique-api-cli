@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/p/critique-api
+      url: https://pypi.org/p/critique-api-cli
     permissions:
       id-token: write
 
