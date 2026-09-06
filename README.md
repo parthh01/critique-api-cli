@@ -9,7 +9,39 @@ any language without Python. Install this package as a standalone tool when a
 terminal interface is convenient; do not add it to an application's runtime
 dependencies unless that application directly needs it.
 
-## Install
+## Agent skill and Claude Code plugin
+
+This repository is also the distribution point for the `create-critique-apis`
+agent skill (`skills/create-critique-apis/`), which teaches a coding agent to
+create, version and run Critique endpoints over plain HTTPS. No CLI is needed to
+use it.
+
+Install it into Claude Code, Cursor, Codex or any other agent supported by
+[skills.sh](https://skills.sh):
+
+```bash
+npx skills add parthh01/critique-api-cli -y            # pick agents interactively
+npx skills add parthh01/critique-api-cli -a codex -y   # one agent; add -g for all projects
+```
+
+Or install it as a Claude Code plugin from this repo's marketplace:
+
+```text
+/plugin marketplace add parthh01/critique-api-cli
+/plugin install critique@critique-labs
+```
+
+Then invoke it as `/critique:create-critique-apis` (Claude Code plugin),
+`/create-critique-apis` (installed as a plain skill), `$create-critique-apis`
+(Codex), or by typing `/` in Cursor's Agent chat. Agents also pick the skill up
+automatically when a task matches its description. Set `CRITIQUE_API_KEY` in the
+shell the agent runs in.
+
+The skill is authored in the Critique API backend and synced here; the plugin
+version in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` is
+bumped on every skill change so Claude Code picks up updates.
+
+## Install the CLI
 
 With `pipx`:
 

@@ -1,0 +1,19 @@
+{
+  "name": "critique-labs",
+  "description": "Critique Labs plugins: hosted agentic-search endpoints you can create, version and run from a coding agent.",
+  "owner": {
+    "name": "Critique Labs",
+    "email": "support@critique-labs.ai",
+    "url": "https://critique-labs.ai"
+  },
+  "plugins": [
+    {
+      "name": "critique",
+      "source": "./",
+      "description": "Create, run and version hosted agentic-search endpoints with Critique API. Adds the /critique:create-critique-apis skill.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://docs.critique-labs.ai/api-platform/agent-created-apis"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "critique",
+  "description": "Create, run and version hosted agentic-search endpoints with Critique API from natural-language research requirements.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Critique Labs",
+    "email": "support@critique-labs.ai",
+    "url": "https://critique-labs.ai"
+  },
+  "homepage": "https://docs.critique-labs.ai/api-platform/agent-created-apis",
+  "repository": "https://github.com/parthh01/critique-api-cli",
+  "license": "MIT",
+  "keywords": ["critique", "search", "research", "api", "agentic-search"]
+}

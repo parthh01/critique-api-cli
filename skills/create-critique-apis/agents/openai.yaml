@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Critique APIs"
+  short_description: "Turn a research task into a hosted search endpoint"
+  default_prompt: "Use $create-critique-apis to design, deploy, and start using a hosted agentic-search endpoint for this research workflow."
